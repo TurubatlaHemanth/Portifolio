@@ -1,0 +1,47 @@
+.experience {
+  padding: 3rem 0;
+  background: #f9fafb;
+}
+
+.exp-item {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem 1.4rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e5e7eb;
+  margin-bottom: 25px;
+}
+
+.exp-header h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.exp-company {
+  display: block;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.exp-dates {
+  display: block;
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 0.8rem;
+}
+
+.exp-list {
+  padding-left: 1.1rem;
+}
+
+.exp-list li {
+  margin-bottom: 0.4rem;
+  position: relative;
+}
+
+.exp-list li::before {
+  content: "•";
+  position: absolute;
+  left: -0.9rem;
+  color: #2563eb;
+}
